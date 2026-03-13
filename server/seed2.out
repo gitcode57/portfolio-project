@@ -1,0 +1,8 @@
+[dotenv@17.3.1] injecting env (2) from .env -- tip: ≡ƒöÉ prevent building .env in docker: https://dotenvx.com/prebuild
+Error seeding data: Error: querySrv ECONNREFUSED _mongodb._tcp.cluster1.ldvewqw.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17) {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.cluster1.ldvewqw.mongodb.net'
+}
